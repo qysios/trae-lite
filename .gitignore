@@ -1,0 +1,9 @@
+.dart_tool/
+.idea/
+build/
+*.iml
+android/.gradle/
+android/local.properties
+ios/Pods/
+*.log
+.DS_Store
